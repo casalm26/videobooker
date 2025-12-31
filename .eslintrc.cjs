@@ -55,6 +55,8 @@ module.exports = {
     ],
     '@typescript-eslint/no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
     '@typescript-eslint/explicit-module-boundary-types': 'off',
+    // Allow .js extensions in imports for TypeScript ES modules
+    'import/no-unresolved': ['error', { ignore: ['\\.js$'] }],
   },
   overrides: [
     {
